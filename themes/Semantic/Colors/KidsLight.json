@@ -353,17 +353,17 @@
         },
         "hover-focus": {
           "primary": {
-            "value": "linear-gradient(45deg, {primitives.white} 0%, {primitives.gray200} 100%)",
+            "value": "linear-gradient(45deg, {gradient.fill.solid.hover-focus.primary.Step_1} 0%, {gradient.fill.solid.hover-focus.primary.Step_2} 100%)",
             "type": "color",
             "description": "Непрозрачный hover-градиент для solid-поверхности; обе точки имеют альфу 100%."
           },
           "secondary": {
-            "value": "linear-gradient(45deg, {primitives.gray200} 0%, {primitives.gray300} 100%)",
+            "value": "linear-gradient(45deg, {gradient.fill.solid.hover-focus.secondary.Step_1} 0%, {gradient.fill.solid.hover-focus.secondary.Step_2} 100%)",
             "type": "color",
             "description": "Непрозрачный hover-градиент для solid-поверхности; обе точки имеют альфу 100%."
           },
           "third": {
-            "value": "linear-gradient(45deg, {primitives.gray300} 0%, {primitives.gray400} 100%)",
+            "value": "linear-gradient(45deg, {gradient.fill.solid.hover-focus.third.Step_1} 0%, {gradient.fill.solid.hover-focus.third.Step_2} 100%)",
             "type": "color",
             "description": "Непрозрачный hover-градиент для solid-поверхности; обе точки имеют альфу 100%."
           },
@@ -707,32 +707,65 @@
         "hover-focus": {
           "primary": {
             "Step_1": {
-              "value": "{primitives.white}",
+              "value": "{color.fill.solid.primary}",
               "type": "color"
             },
             "Step_2": {
-              "value": "{primitives.gray200}",
-              "type": "color"
+              "value": "{color.fill.solid.primary}",
+              "type": "color",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "mix",
+                    "value": "0.04",
+                    "space": "srgb",
+                    "color": "{primitives.iris1300}",
+                    "format": "hex"
+                  }
+                }
+              }
             }
           },
           "secondary": {
             "Step_1": {
-              "value": "{primitives.gray200}",
+              "value": "{color.fill.solid.secondary}",
               "type": "color"
             },
             "Step_2": {
-              "value": "{primitives.gray300}",
-              "type": "color"
+              "value": "{color.fill.solid.secondary}",
+              "type": "color",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "mix",
+                    "value": "0.06",
+                    "space": "srgb",
+                    "color": "{primitives.iris1300}",
+                    "format": "hex"
+                  }
+                }
+              }
             }
           },
           "third": {
             "Step_1": {
-              "value": "{primitives.gray300}",
+              "value": "{color.fill.solid.third}",
               "type": "color"
             },
             "Step_2": {
-              "value": "{primitives.gray400}",
-              "type": "color"
+              "value": "{color.fill.solid.third}",
+              "type": "color",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "mix",
+                    "value": "0.06",
+                    "space": "srgb",
+                    "color": "{primitives.iris1300}",
+                    "format": "hex"
+                  }
+                }
+              }
             }
           },
           "inverse": {
