@@ -19,135 +19,135 @@
   },
   "lineHeights": {
     "12": {
-      "value": 12,
+      "value": "12",
       "type": "lineHeights"
     },
     "14": {
-      "value": 14,
+      "value": "14",
       "type": "lineHeights"
     },
     "15": {
-      "value": 15,
+      "value": "15",
       "type": "lineHeights"
     },
     "16": {
-      "value": 16,
+      "value": "16",
       "type": "lineHeights"
     },
     "17": {
-      "value": 17,
+      "value": "17",
       "type": "lineHeights"
     },
     "18": {
-      "value": 18,
+      "value": "18",
       "type": "lineHeights"
     },
     "19": {
-      "value": 19,
+      "value": "19",
       "type": "lineHeights"
     },
     "20": {
-      "value": 20,
+      "value": "20",
       "type": "lineHeights"
     },
     "21": {
-      "value": 21,
+      "value": "21",
       "type": "lineHeights"
     },
     "22": {
-      "value": 22,
+      "value": "22",
       "type": "lineHeights"
     },
     "24": {
-      "value": 24,
+      "value": "24",
       "type": "lineHeights"
     },
     "26": {
-      "value": 26,
+      "value": "26",
       "type": "lineHeights"
     },
     "28": {
-      "value": 28,
+      "value": "28",
       "type": "lineHeights"
     },
     "30": {
-      "value": 30,
+      "value": "30",
       "type": "lineHeights"
     },
     "32": {
-      "value": 32,
+      "value": "32",
       "type": "lineHeights"
     },
     "34": {
-      "value": 34,
+      "value": "34",
       "type": "lineHeights"
     },
     "36": {
-      "value": 36,
+      "value": "36",
       "type": "lineHeights"
     },
     "38": {
-      "value": 38,
+      "value": "38",
       "type": "lineHeights"
     },
     "40": {
-      "value": 40,
+      "value": "40",
       "type": "lineHeights"
     },
     "42": {
-      "value": 42,
+      "value": "42",
       "type": "lineHeights"
     },
     "44": {
-      "value": 44,
+      "value": "44",
       "type": "lineHeights"
     },
     "46": {
-      "value": 46,
+      "value": "46",
       "type": "lineHeights"
     },
     "48": {
-      "value": 48,
+      "value": "48",
       "type": "lineHeights"
     },
     "54": {
-      "value": 54,
+      "value": "54",
       "type": "lineHeights"
     },
     "56": {
-      "value": 56,
+      "value": "56",
       "type": "lineHeights"
     },
     "60": {
-      "value": 60,
+      "value": "60",
       "type": "lineHeights"
     },
     "62": {
-      "value": 62,
+      "value": "62",
       "type": "lineHeights"
     },
     "64": {
-      "value": 64,
+      "value": "64",
       "type": "lineHeights"
     },
     "72": {
-      "value": 72,
+      "value": "72",
       "type": "lineHeights"
     },
     "96": {
-      "value": 96,
+      "value": "96",
       "type": "lineHeights"
     },
     "104": {
-      "value": 104,
+      "value": "104",
       "type": "lineHeights"
     },
     "108": {
-      "value": 108,
+      "value": "108",
       "type": "lineHeights"
     },
     "120": {
-      "value": 120,
+      "value": "120",
       "type": "lineHeights"
     }
   },
@@ -203,159 +203,159 @@
   },
   "fontSize": {
     "8": {
-      "value": 8,
+      "value": "8",
       "type": "fontSizes"
     },
     "9": {
-      "value": 9,
+      "value": "9",
       "type": "fontSizes"
     },
     "10": {
-      "value": 10,
+      "value": "10",
       "type": "fontSizes"
     },
     "11": {
-      "value": 11,
+      "value": "11",
       "type": "fontSizes"
     },
     "12": {
-      "value": 12,
+      "value": "12",
       "type": "fontSizes"
     },
     "13": {
-      "value": 13,
+      "value": "13",
       "type": "fontSizes"
     },
     "14": {
-      "value": 14,
+      "value": "14",
       "type": "fontSizes"
     },
     "15": {
-      "value": 15,
+      "value": "15",
       "type": "fontSizes"
     },
     "16": {
-      "value": 16,
+      "value": "16",
       "type": "fontSizes"
     },
     "17": {
-      "value": 17,
+      "value": "17",
       "type": "fontSizes"
     },
     "18": {
-      "value": 18,
+      "value": "18",
       "type": "fontSizes"
     },
     "20": {
-      "value": 20,
+      "value": "20",
       "type": "fontSizes"
     },
     "22": {
-      "value": 22,
+      "value": "22",
       "type": "fontSizes"
     },
     "23": {
-      "value": 23,
+      "value": "23",
       "type": "fontSizes"
     },
     "24": {
-      "value": 24,
+      "value": "24",
       "type": "fontSizes"
     },
     "26": {
-      "value": 26,
+      "value": "26",
       "type": "fontSizes"
     },
     "27": {
-      "value": 27,
+      "value": "27",
       "type": "fontSizes"
     },
     "28": {
-      "value": 28,
+      "value": "28",
       "type": "fontSizes"
     },
     "30": {
-      "value": 30,
+      "value": "30",
       "type": "fontSizes"
     },
     "31": {
-      "value": 31,
+      "value": "31",
       "type": "fontSizes"
     },
     "32": {
-      "value": 32,
+      "value": "32",
       "type": "fontSizes"
     },
     "35": {
-      "value": 35,
+      "value": "35",
       "type": "fontSizes"
     },
     "36": {
-      "value": 36,
+      "value": "36",
       "type": "fontSizes"
     },
     "38": {
-      "value": 38,
+      "value": "38",
       "type": "fontSizes"
     },
     "40": {
-      "value": 40,
+      "value": "40",
       "type": "fontSizes"
     },
     "42": {
-      "value": 42,
+      "value": "42",
       "type": "fontSizes"
     },
     "43": {
-      "value": 43,
+      "value": "43",
       "type": "fontSizes"
     },
     "48": {
-      "value": 48,
+      "value": "48",
       "type": "fontSizes"
     },
     "50": {
-      "value": 50,
+      "value": "50",
       "type": "fontSizes"
     },
     "56": {
-      "value": 56,
+      "value": "56",
       "type": "fontSizes"
     },
     "58": {
-      "value": 58,
+      "value": "58",
       "type": "fontSizes"
     },
     "60": {
-      "value": 60,
+      "value": "60",
       "type": "fontSizes"
     },
     "64": {
-      "value": 64,
+      "value": "64",
       "type": "fontSizes"
     },
     "70": {
-      "value": 70,
+      "value": "70",
       "type": "fontSizes"
     },
     "72": {
-      "value": 72,
+      "value": "72",
       "type": "fontSizes"
     },
     "98": {
-      "value": 98,
+      "value": "98",
       "type": "fontSizes"
     },
     "100": {
-      "value": 100,
+      "value": "100",
       "type": "fontSizes"
     },
     "116": {
-      "value": 116,
+      "value": "116",
       "type": "fontSizes"
     },
     "120": {
-      "value": 120,
+      "value": "120",
       "type": "fontSizes"
     }
   },
@@ -403,15 +403,15 @@
   },
   "paragraphSpacing": {
     "0": {
-      "value": 0,
+      "value": "0",
       "type": "paragraphSpacing"
     },
     "30": {
-      "value": 30,
+      "value": "30",
       "type": "paragraphSpacing"
     },
     "36": {
-      "value": 36,
+      "value": "36",
       "type": "paragraphSpacing"
     }
   },

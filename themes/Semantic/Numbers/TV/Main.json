@@ -197,6 +197,11 @@
       "type": "borderRadius",
       "description": "36"
     },
+    "1200": {
+      "value": "{corner-radius.base} * 6",
+      "type": "borderRadius",
+      "description": "36"
+    },
     "round": {
       "value": "9999",
       "type": "borderRadius",
