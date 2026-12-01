@@ -448,6 +448,13 @@
           "description": "Цвет текста и иконки невыбранного пункта меню. Обычное доступное состояние, не disabled; настраивается независимо от selected-заливки."
         }
       },
+      "context-menu": {
+        "fill": {
+          "value": "{primitives.white}",
+          "type": "color",
+          "description": "Непрозрачная заливка контейнера контекстного меню."
+        }
+      },
       "sber-gradient": {
         "value": "{brand.partners.sber-gradient}",
         "type": "color"

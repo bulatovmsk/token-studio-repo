@@ -461,6 +461,13 @@
           "description": "Цвет текста и иконки невыбранного пункта меню. Обычное доступное состояние, не disabled; настраивается независимо от selected-заливки."
         }
       },
+      "context-menu": {
+        "fill": {
+          "value": "{primitives.gray1100}",
+          "type": "color",
+          "description": "Непрозрачная заливка контейнера контекстного меню."
+        }
+      },
       "progress-bar": {
         "value": "linear-gradient(270deg, {primitives.gray200} 0%, {primitives.gray200} 33%, {primitives.gray200} 67%, {primitives.gray200} 100%)",
         "type": "color"
