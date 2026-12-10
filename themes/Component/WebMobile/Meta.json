@@ -560,6 +560,10 @@
         }
       },
       "padding-horizontal": {
+        "desktop": {
+          "value": "10",
+          "type": "spacing"
+        },
         "tablet": {
           "value": "10",
           "type": "spacing"
