@@ -623,12 +623,12 @@
     },
     "shadow": {
       "primary": {
-        "value": "rgba( {primitives.black} , 0.1)",
+        "value": "rgba( {primitives.iris1300} , 0.1)",
         "type": "color",
         "description": "Основной цвет тени."
       },
       "secondary": {
-        "value": "rgba( {primitives.black} , 0.15)",
+        "value": "rgba( {primitives.iris1300} , 0.15)",
         "type": "color",
         "description": "Цвет более выраженной тени."
       },
