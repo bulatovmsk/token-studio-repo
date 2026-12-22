@@ -642,14 +642,14 @@
     },
     "shadow": {
       "primary": {
-        "value": "rgba( {primitives.black} , 0.1)",
+        "value": "rgba( {primitives.black} , 0.15)",
         "type": "color",
         "description": "Основной цвет тени."
       },
       "secondary": {
-        "value": "rgba( {primitives.black} , 0.15)",
+        "value": "rgba( {primitives.black} , 0.1)",
         "type": "color",
-        "description": "Цвет более выраженной тени."
+        "description": "Цвет менее выраженной тени."
       },
       "accent-focus": {
         "value": "rgba( {primitives.iris800} , 0.7)",
