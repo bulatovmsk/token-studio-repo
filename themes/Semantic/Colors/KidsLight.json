@@ -328,9 +328,9 @@
           "description": "Непрозрачная поверхность айленда на gray400. Темнее предыдущего уровня для последовательного вложения primary → secondary → third → fourth. Для тёмного text-icon; цвета контролов задаются компонентными токенами."
         },
         "inverse": {
-          "value": "{primitives.iris900}",
+          "value": "{primitives.gray1200}",
           "type": "color",
-          "description": "Тёмная iris-поверхность для text-icon.inverse."
+          "description": "Нейтральная тёмная поверхность для светлого text-icon.inverse."
         },
         "positive": {
           "value": "{primitives.green500}",
@@ -368,7 +368,7 @@
             "description": "Непрозрачный hover-градиент для solid-поверхности; обе точки имеют альфу 100%."
           },
           "inverse": {
-            "value": "linear-gradient(45deg, {primitives.iris900} 0%, {primitives.iris800} 100%)",
+            "value": "linear-gradient(45deg, {primitives.gray1100} 0%, {primitives.gray1000} 100%)",
             "type": "color",
             "description": "Hover для inverse-поверхности со светлым inverse-текстом. Непрозрачный градиент поверх solid.inverse."
           }
@@ -754,11 +754,11 @@
           },
           "inverse": {
             "Step_1": {
-              "value": "{primitives.iris900}",
+              "value": "{primitives.gray1100}",
               "type": "color"
             },
             "Step_2": {
-              "value": "{primitives.iris800}",
+              "value": "{primitives.gray1000}",
               "type": "color"
             }
           }
